@@ -1,0 +1,45 @@
+# Evidence Index and Screenshot Collection Plan
+
+**Status:** Evidence inventory documented; dashboard screenshots **not yet collected for GitHub**. This directory intentionally contains no raw forensic logs or unredacted event exports.
+
+## Published case studies
+
+- [IR-LAB-003 — SSH attempts and correlation tuning](../investigations/IR-LAB-003-ssh-bruteforce.md)
+- [IR-LAB-004 — Linux Cron and systemd file-integrity alerts](../investigations/IR-LAB-004-linux-persistence.md)
+- [IR-LAB-005 — Windows PowerShell and Run-key activity](../investigations/IR-LAB-005-windows-persistence.md)
+- [Evidence handling and integrity methodology](../forensics/evidence-methodology.md)
+
+## Screenshot plan
+
+| Proposed image | Case | What must be visible | Status |
+| --- | --- | --- | --- |
+| `ir-lab-003-custom-ssh-alert.png` | IR-LAB-003 | Rule 100101, agent, timestamp, source IP, severity and related SSH event details | Not captured for repository |
+| `ir-lab-003-tuning-validation.png` | IR-LAB-003 | Post-tuning rule 100101 result; ideally five unique underlying sshd events, if safely reproducible from preserved logs | Not captured for repository |
+| `ir-lab-004-cron-fim.png` | IR-LAB-004 | Rule 100105, real-time FIM event and monitored Cron directory path | Not captured for repository |
+| `ir-lab-004-systemd-fim.png` | IR-LAB-004 | Rule 100106 alert, agent and time; do not claim expanded fields not shown | Not captured for repository |
+| `ir-lab-005-powershell.png` | IR-LAB-005 | Built-in rule 92057, severity, time and Sysmon process creation details | Not captured for repository |
+| `ir-lab-005-registry.png` | IR-LAB-005 | Rule 100104, Sysmon Registry SetValue, benign Run-key test value | Not captured for repository |
+
+**Screenshots must be from the actual lab.** Do not mock dashboard views or recreate an event image and present it as an original alert.
+
+## Redaction checklist (before any GitHub commit)
+
+- [ ] Remove visible credentials, access tokens, recovery codes, cookies and environment secrets.
+- [ ] Hide Windows account names, security identifiers (SIDs), host-unique GUIDs and personally identifying paths unless essential and reviewed.
+- [ ] Crop browser tabs, bookmarks, profile avatars, local network details not required for explanation and unrelated event data.
+- [ ] Avoid uploading complete `alerts.json`, `auth.log`, Sysmon XML exports, shell histories, or full `ossec.conf`.
+- [ ] Keep enough context to verify the rule ID, observable event, time and disposition.
+- [ ] Clearly label any redaction and never alter a timestamp or alert value to improve the narrative.
+- [ ] Confirm that the repository is still private before uploading; review again before making it public.
+
+## Evidence handling convention
+
+- Maintain original acquisitions and manifests **outside GitHub** in the controlled lab.
+- For any redacted screenshots or textual excerpts, preserve a separate original and note that the published artifact is a derivative.
+- Use UTC in incident timelines, recording any local-time conversion when needed.
+- Mark observations, analyst inferences and gaps separately.
+- Do not claim event execution, successful authentication or compromise from alert severity alone.
+
+## Optional future layout
+
+When vetted, screenshots can be stored here under subdirectories such as `screenshots/IR-LAB-003/`. No placeholder image files are needed.
