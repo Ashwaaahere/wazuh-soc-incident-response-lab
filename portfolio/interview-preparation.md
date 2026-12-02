@@ -38,7 +38,7 @@ Use this page to explain **verified work**, not to memorize inflated impact clai
 
 ## Q7. What would you improve next?
 
-**Answer:** Publish exact reviewed rule XML, expand benign/negative test fixtures, recheck non-SSH journald coverage after filtering, and add rule-level false-positive metrics across a larger event dataset. I would also improve evidence acquisition and rollback automation.
+**Answer:** Maintain the [published sanitized rule XML](../detection-rules/local_rules.xml), expand benign/negative test fixtures, recheck non-SSH journald coverage after filtering, and add rule-level false-positive metrics across a larger event dataset. I would also improve evidence acquisition and rollback automation.
 
 ## Honest resume/interview boundaries
 
