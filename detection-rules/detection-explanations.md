@@ -2,7 +2,7 @@
 
 This document summarizes the **six custom Wazuh rules developed and tested during the lab**, and records the exact distinction between observed alerts and intended custom detections.
 
-> **Source-code status:** The original complete `/var/ossec/etc/rules/local_rules.xml` file has **not** been exported into this repository. This page describes verified rule behavior and test outcomes. It is **not** a drop-in replacement for the original XML. Export and independently review the exact XML before publishing it.
+> **Source-code status:** The [sanitized XML](local_rules.xml) is available in this repository and contains the six security detection rules exported from `/var/ossec/etc/rules/local_rules.xml` on the SOC VM. The lab-only Windows test rule 100777 and example comments were omitted; detection logic was retained. This page documents observed behavior and test outcomes separately from the source.
 
 | Custom rule | Purpose | Observed severity | ATT&CK mapping | Practical limitation |
 | --- | --- | --- | --- | --- |
@@ -42,6 +42,6 @@ This document summarizes the **six custom Wazuh rules developed and tested durin
 5. Include at least one benign-control test where feasible; the Microsoft Edge Run-key update provided a useful naturally occurring example.
 6. Verify that collection filters do not unintentionally remove useful non-target events.
 
-### XML publication backlog
+### XML provenance and publication status
 
-The full rule XML still needs an exact export from the original SOC VM, syntax review and a sanitized commit. **Do not recreate an approximate file and label it the original.** The source of truth is the deployed rule file on the SOC VM.
+The original SOC VM rule file was exported and its SHA-256 recorded. A sanitized portfolio copy is committed as [local_rules.xml](local_rules.xml); the original complete export remains separate. The uploaded text was read back and verified against the sanitized content. The sanitized copy has not been independently runtime-tested on the manager; validate it with Wazuh test utilities and check for rule ID conflicts before deployment. Final repository-wide privacy and accuracy review remains open. The deployed rule file on the SOC VM remains the source of truth.
