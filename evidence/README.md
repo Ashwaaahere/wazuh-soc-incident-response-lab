@@ -13,7 +13,7 @@
 
 | Proposed image | Case | What must be visible | Status |
 | --- | --- | --- | --- |
-| `ir-lab-003-custom-ssh-alert.png` | IR-LAB-003 | Rule 100101, agent, timestamp, source IP, severity and related SSH event details | Not captured for repository |
+| [IR-LAB-003 alert source](screenshots/IR-LAB-003/IR-LAB-003-alert-source-redacted.png) and [correlation details](screenshots/IR-LAB-003/IR-LAB-003-alert-correlation-redacted.png) | IR-LAB-003 | Original rule 100101, agent, timestamp, source IP, severity, and duplicated SSH previous_output | Uploaded; redacted derivatives |
 | `ir-lab-003-tuning-validation.png` | IR-LAB-003 | Post-tuning rule 100101 result; ideally five unique underlying sshd events, if safely reproducible from preserved logs | Not captured for repository |
 | `ir-lab-004-cron-fim.png` | IR-LAB-004 | Rule 100105, real-time FIM event and monitored Cron directory path | Not captured for repository |
 | `ir-lab-004-systemd-fim.png` | IR-LAB-004 | Rule 100106 alert, agent and time; do not claim expanded fields not shown | Not captured for repository |
