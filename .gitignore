@@ -1,0 +1,66 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.kdbx
+**/client.keys
+**/authd.pass
+**/wazuh-passwords.txt
+**/ossec.conf
+**/ossec.conf.*
+**/wazuh-install-files*
+**/secrets/
+**/credentials/
+
+# Raw evidence: retain outside the repository
+*.log
+*.log.*
+*.evtx
+*.pcap
+*.pcapng
+*.journal
+*.journal~
+*.jsonl
+**/alerts.json
+**/archives.json
+**/ossec-alerts-*
+**/auth.log*
+**/ssh-journal.txt
+**/raw/
+**/raw-evidence/
+**/unredacted/
+**/evidence-working/
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.gz
+*.7z
+*.rar
+*.vdi
+*.vmdk
+*.vhd
+*.vhdx
+*.iso
+
+# Evidence images must be explicitly named as reviewed derivatives
+/evidence/screenshots/**/*.png
+!/evidence/screenshots/**/*-redacted.png
+/evidence/screenshots/**/*.jpg
+/evidence/screenshots/**/*.jpeg
+/evidence/screenshots/**/*.webp
+
+# Local tooling
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+
+# Ignore rules are guardrails, not a substitute for reviewing content/history.
