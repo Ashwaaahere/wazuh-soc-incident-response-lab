@@ -2,7 +2,7 @@
 
 Hands-on, isolated cybersecurity lab focused on **detection engineering, incident response, digital forensics, threat hunting, and detection-quality improvement**.
 
-> **Status:** Core lab implementation (Weeks 1–5) and the initial Week 6 portfolio package are documented. Original XML source export and final publication/privacy review remain open. All simulations were authorized and performed in a controlled environment.
+> **Status:** Core lab implementation (Weeks 1–5) and the initial Week 6 portfolio package are documented. The sanitized custom detection XML is now included; final publication/privacy review remains open. All simulations were authorized and performed in a controlled environment.
 
 ## Highlights
 
@@ -29,7 +29,7 @@ See [SOC lab architecture](architecture/soc-architecture.md) for the logical net
 | 100105 | Changes under `/etc/cron.d` | ATT&CK T1053.003 |
 | 100106 | Changes under `/etc/systemd/system` | ATT&CK T1543.002 |
 
-See the [detection engineering inventory](detection-rules/detection-explanations.md) for observed rule behavior, limitations and the outstanding exact XML export. **This repository does not yet include the original `local_rules.xml`; the documented rule IDs are not a substitute for deployable source.**
+See the [detection engineering inventory](detection-rules/detection-explanations.md) for observed rule behavior and limitations, and [custom rule XML](detection-rules/local_rules.xml) for the six rule definitions exported from the SOC VM. The portfolio copy omits the lab-only Windows test rule 100777 and example comments; the original backup is retained separately. Validate the rules against your Wazuh version and existing configuration before deployment.
 
 ## Investigation summaries
 
@@ -56,7 +56,7 @@ The source logs were sometimes actively growing at collection time. For those, t
 - [x] Add 15 redacted evidence screenshots and evidence-handling methodology
 - [x] Add reproducibility/setup notes and lessons learned
 - [x] Add interview preparation guide
-- [ ] Export and sanitize exact original `local_rules.xml` for reproducible rule implementation
+- [x] Export and sanitize original `local_rules.xml` for reproducible rule implementation
 - [ ] Perform final privacy/redaction and accuracy review before considering public visibility
 
 ## Professional presentation
