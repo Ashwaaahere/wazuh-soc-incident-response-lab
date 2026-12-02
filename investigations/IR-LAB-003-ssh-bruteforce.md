@@ -70,6 +70,6 @@ The simulation was authorized and stopped without need for containment. There wa
 
 ### Evidence handling
 
-Working copies of the November 29 Wazuh alert archive, Ubuntu auth log and an extracted SSH journal were preserved with SHA-256 fingerprints and manifests. The journal text export is not a binary journal acquisition. Raw records and private identifiers are intentionally not included here. See the evidence methodology (forthcoming) for provenance notes.
+Working copies of the November 29 Wazuh alert archive, Ubuntu auth log and an extracted SSH journal were preserved with SHA-256 fingerprints and manifests. The journal text export is not a binary journal acquisition. Raw records and private identifiers are intentionally not included here. See the [evidence methodology](../forensics/evidence-methodology.md) for provenance notes.
 
 **Scope:** One isolated, authorized lab exercise; not a real intruder or successful brute-force compromise.
