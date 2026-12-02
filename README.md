@@ -2,7 +2,7 @@
 
 Hands-on, isolated cybersecurity lab focused on **detection engineering, incident response, digital forensics, threat hunting, and detection-quality improvement**.
 
-> **Status:** Core six-week lab's technical work through Week 5 is complete; portfolio publishing (Week 6) is in progress. All simulations were authorized and performed in a controlled environment.
+> **Status:** Core lab implementation (Weeks 1–5) and the initial Week 6 portfolio package are documented. Original XML source export and final publication/privacy review remain open. All simulations were authorized and performed in a controlled environment.
 
 ## Highlights
 
@@ -16,7 +16,7 @@ Hands-on, isolated cybersecurity lab focused on **detection engineering, inciden
 
 ## Architecture
 
-See [SOC lab architecture](architecture/soc-architecture.md) for the logical network, virtual machines, telemetry flow and management interfaces.
+See [SOC lab architecture](architecture/soc-architecture.md) for the logical network, virtual machines, telemetry flow and management interfaces. For setup and validation, see [SOC server setup](setup/wazuh-installation.md) and [endpoint configuration](setup/endpoint-configuration.md).
 
 ## Detection summary
 
@@ -29,6 +29,8 @@ See [SOC lab architecture](architecture/soc-architecture.md) for the logical net
 | 100105 | Changes under `/etc/cron.d` | ATT&CK T1053.003 |
 | 100106 | Changes under `/etc/systemd/system` | ATT&CK T1543.002 |
 
+See the [detection engineering inventory](detection-rules/detection-explanations.md) for observed rule behavior, limitations and the outstanding exact XML export. **This repository does not yet include the original `local_rules.xml`; the documented rule IDs are not a substitute for deployable source.**
+
 ## Investigation summaries
 
 | Case | Activity | Evidence-based disposition |
@@ -37,9 +39,11 @@ See [SOC lab architecture](architecture/soc-architecture.md) for the logical net
 | IR-LAB-004 | Benign Cron and systemd persistence-location artifacts | Authorized simulation; no execution observed for the test artifacts |
 | IR-LAB-005 | Benign encoded PowerShell and Run-key modification | Authorized simulation; no registry-triggered Notepad launch established |
 
+See the [evidence index](evidence/README.md) for **15 redacted screenshots** supporting the incident reports and the SSH regression test, and [forensics methodology](forensics/evidence-methodology.md) for recorded SHA-256 values and collection limitations.
+
 ## Evidence and limitations
 
-This repository will contain only **sanitized** screenshots, bounded event extracts and configuration excerpts. It will **not** publish raw complete auth logs, forensic archives, secrets, unique host/user identifiers or sensitive endpoint data.
+This repository contains **redacted** screenshot derivatives, bounded investigative descriptions and selected configuration excerpts. It will **not** publish raw complete auth logs, forensic archives, secrets, unique host/user identifiers or sensitive endpoint data.
 
 The source logs were sometimes actively growing at collection time. For those, the copied files were individually hashed and byte-compared against the source's matching prefix; these are defensible **working-copy integrity checks**, not a full-disk image or a formal chain-of-custody procedure. An alert rule or ATT&CK mapping does not by itself establish malicious intent or endpoint compromise.
 
@@ -47,11 +51,19 @@ The source logs were sometimes actively growing at collection time. For those, t
 
 - [x] Private repository initialized
 - [x] Project overview and logical architecture
-- [ ] Publish reviewed incident case studies
-- [ ] Add sanitized detection-rule snippets and regression tests
-- [ ] Add evidence-handling methodology and sanitized example artifacts
-- [ ] Add reproducibility/setup notes and lessons learned
-- [ ] Review everything before considering public visibility
+- [x] Publish three evidence-grounded incident case studies
+- [x] Document six detection behaviors and SSH correlation regression findings
+- [x] Add 15 redacted evidence screenshots and evidence-handling methodology
+- [x] Add reproducibility/setup notes and lessons learned
+- [x] Add interview preparation guide
+- [ ] Export and sanitize exact original `local_rules.xml` for reproducible rule implementation
+- [ ] Perform final privacy/redaction and accuracy review before considering public visibility
+
+## Professional presentation
+
+- [Lessons learned](lessons-learned.md)
+- [Interview preparation](portfolio/interview-preparation.md)
+- [Evidence index](evidence/README.md)
 
 ## Technology
 
