@@ -1,6 +1,6 @@
 # Evidence Index and Screenshot Collection Plan
 
-**Status:** IR-LAB-003 original alert and IR-LAB-004 Cron/systemd screenshots are uploaded as redacted derivatives. IR-LAB-005 screenshots are uploaded; only the IR-LAB-003 post-tuning image remains pending. This directory intentionally contains no raw forensic logs or unredacted event exports.
+**Status:** All 15 planned screenshots for IR-LAB-003 (including post-tuning verification), IR-LAB-004 and IR-LAB-005 have been uploaded as redacted derivatives. This directory intentionally contains no raw forensic logs or unredacted event exports.
 
 ## Published case studies
 
@@ -14,7 +14,7 @@
 | Proposed image | Case | What must be visible | Status |
 | --- | --- | --- | --- |
 | [IR-LAB-003 alert source](screenshots/IR-LAB-003/IR-LAB-003-alert-source-redacted.png) and [correlation details](screenshots/IR-LAB-003/IR-LAB-003-alert-correlation-redacted.png) | IR-LAB-003 | Original rule 100101, agent, timestamp, source IP, severity, and duplicated SSH previous_output | Uploaded; redacted derivatives |
-| `ir-lab-003-tuning-validation.png` | IR-LAB-003 | Post-tuning rule 100101 result; ideally five unique underlying sshd events, if safely reproducible from preserved logs | Not captured for repository |
+| [Post-tuning event](screenshots/IR-LAB-003/IR-LAB-003-post-tuning-event-redacted.png) and [post-tuning correlation](screenshots/IR-LAB-003/IR-LAB-003-post-tuning-correlation-redacted.png) | IR-LAB-003 | Post-tuning 100101 alert from /var/log/auth.log: unique sshd PIDs and source ports; full five-event sequence also documented from preserved logs | Uploaded; redacted derivatives |
 | [Cron alert](screenshots/IR-LAB-004/IR-LAB-004-cron-alert-redacted.png) and [Cron FIM details](screenshots/IR-LAB-004/IR-LAB-004-cron-fim-redacted.png) | IR-LAB-004 | Rule 100105, real-time FIM `added` event and `/etc/cron.d/ir-lab-004` | Uploaded; redacted derivatives |
 | [systemd alert](screenshots/IR-LAB-004/IR-LAB-004-systemd-alert-redacted.png) and [systemd FIM details](screenshots/IR-LAB-004/IR-LAB-004-systemd-fim-redacted.png) | IR-LAB-004 | Rule 100106, real-time FIM `added` event and `/etc/systemd/system/ir-lab-004.service` | Uploaded; redacted derivatives |
 | [Encoded command](screenshots/IR-LAB-005/IR-LAB-005-powershell-process-redacted.png), [process ancestry](screenshots/IR-LAB-005/IR-LAB-005-powershell-ancestry-redacted.png), [Sysmon Event 1](screenshots/IR-LAB-005/IR-LAB-005-powershell-sysmon-redacted.png), [rule 92057](screenshots/IR-LAB-005/IR-LAB-005-powershell-rule-redacted.png) | IR-LAB-005 | PowerShell encoded-command process creation, parent-child linkage, built-in rule 92057, T1059.001 | Uploaded; redacted derivatives |
