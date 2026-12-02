@@ -39,7 +39,7 @@ Type=oneshot
 ExecStart=/usr/bin/true
 ```
 
-Wazuh reported custom rule **100106**, Level 8, at approximately **20:00:09 UTC**. File metadata and the sudo journal showed a root-owned file created at that time by the authorized operator. The dashboard screenshot showed a matching rule alert, although the expanded matching path/event type was not preserved in the reviewed screenshot.
+Wazuh reported custom rule **100106**, Level 8, at approximately **20:00:09 UTC**. File metadata and the sudo journal showed a root-owned file created at that time by the authorized operator. The expanded Dashboard alert is now preserved in screenshots and confirms `syscheck.event=added`, `syscheck.mode=realtime`, and `syscheck.path=/etc/systemd/system/ir-lab-004.service`, alongside rule 100106 and ATT&CK T1543.002.
 
 The unit was **not enabled or started** as part of the exercise.
 
