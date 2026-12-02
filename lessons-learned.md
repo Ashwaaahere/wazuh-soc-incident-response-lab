@@ -48,7 +48,7 @@ This lab demonstrates a functional SOC monitoring setup, rule testing, forensic-
 
 ## Suggested next technical iterations
 
-- Export and publish a sanitized, exact copy of the six custom rules from the lab's `local_rules.xml`.
+- Maintain the [published sanitized custom rule XML](detection-rules/local_rules.xml) and validate future changes against the deployed rules.
 - Add automated safe test fixtures and negative controls for every rule.
 - Measure detection precision across a larger event corpus without double-counted log sources.
 - Document rollback verification and test non-SSH journald coverage after the filter.
