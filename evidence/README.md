@@ -1,6 +1,6 @@
 # Evidence Index and Screenshot Collection Plan
 
-**Status:** Evidence inventory documented; dashboard screenshots **not yet collected for GitHub**. This directory intentionally contains no raw forensic logs or unredacted event exports.
+**Status:** IR-LAB-003 original alert and IR-LAB-004 Cron/systemd screenshots are uploaded as redacted derivatives. IR-LAB-005 screenshots and IR-LAB-003 post-tuning image remain pending. This directory intentionally contains no raw forensic logs or unredacted event exports.
 
 ## Published case studies
 
@@ -15,8 +15,8 @@
 | --- | --- | --- | --- |
 | [IR-LAB-003 alert source](screenshots/IR-LAB-003/IR-LAB-003-alert-source-redacted.png) and [correlation details](screenshots/IR-LAB-003/IR-LAB-003-alert-correlation-redacted.png) | IR-LAB-003 | Original rule 100101, agent, timestamp, source IP, severity, and duplicated SSH previous_output | Uploaded; redacted derivatives |
 | `ir-lab-003-tuning-validation.png` | IR-LAB-003 | Post-tuning rule 100101 result; ideally five unique underlying sshd events, if safely reproducible from preserved logs | Not captured for repository |
-| `ir-lab-004-cron-fim.png` | IR-LAB-004 | Rule 100105, real-time FIM event and monitored Cron directory path | Not captured for repository |
-| `ir-lab-004-systemd-fim.png` | IR-LAB-004 | Rule 100106 alert, agent and time; do not claim expanded fields not shown | Not captured for repository |
+| [Cron alert](screenshots/IR-LAB-004/IR-LAB-004-cron-alert-redacted.png) and [Cron FIM details](screenshots/IR-LAB-004/IR-LAB-004-cron-fim-redacted.png) | IR-LAB-004 | Rule 100105, real-time FIM `added` event and `/etc/cron.d/ir-lab-004` | Uploaded; redacted derivatives |
+| [systemd alert](screenshots/IR-LAB-004/IR-LAB-004-systemd-alert-redacted.png) and [systemd FIM details](screenshots/IR-LAB-004/IR-LAB-004-systemd-fim-redacted.png) | IR-LAB-004 | Rule 100106, real-time FIM `added` event and `/etc/systemd/system/ir-lab-004.service` | Uploaded; redacted derivatives |
 | `ir-lab-005-powershell.png` | IR-LAB-005 | Built-in rule 92057, severity, time and Sysmon process creation details | Not captured for repository |
 | `ir-lab-005-registry.png` | IR-LAB-005 | Rule 100104, Sysmon Registry SetValue, benign Run-key test value | Not captured for repository |
 
