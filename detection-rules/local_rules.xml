@@ -1,0 +1,70 @@
+<!-- Local rules -->
+
+<!-- Modify it at your will. -->
+<!-- Copyright (C) 2015, Wazuh Inc. -->
+
+<!-- Portfolio export: lab-only Windows event 777 test rule omitted. -->
+<group name="ir_lab,sshd">
+  <rule id="100101" level="8" frequency="5" timeframe="60">
+  <if_matched_sid>5710</if_matched_sid>
+  <same_source_ip />
+  <description>IR Lab: Possible SSH brute force - repeated invalid usernames from the same source IP within 60 seconds</description>
+  <mitre>
+    <id>T1110</id>
+  </mitre>
+  <group>authentication_failed,ir_lab_ssh,</group>
+</rule>
+</group>
+<group name="ir_lab,linux_privilege,">
+  <rule id="100102" level="5">
+    <if_sid>5402,5403</if_sid>
+    <field name="command" type="pcre2">^/usr/bin/passwd\s+-S(?:\s|$)</field>
+    <description>IR Lab: Privileged password-status inspection detected</description>
+    <group>ir_lab_privilege,</group>
+  </rule>
+</group>
+<group name="ir_lab,powershell,sysmon,">
+  <rule id="100103" level="7">
+    <if_group>sysmon_event1</if_group>
+    <field name="win.eventdata.originalFileName" type="pcre2">(?i)^PowerShell\.EXE$</field>
+    <field name="win.eventdata.commandLine" type="pcre2">(?i)(?:^|\s)-(?:EncodedCommand|enc|e)(?:\s|$)</field>
+    <description>IR Lab: PowerShell executed with an encoded command argument</description>
+    <mitre>
+      <id>T1059.001</id>
+    </mitre>
+    <group>ir_lab_powershell,</group>
+  </rule>
+</group>
+<group name="ir_lab,windows_persistence,">
+  <rule id="100104" level="8">
+  <if_sid>92300</if_sid>
+  <field name="win.eventdata.eventType" type="pcre2">^SetValue$</field>
+  <description>IR Lab: Windows Registry Run-key value set detected</description>
+  <mitre>
+    <id>T1547.001</id>
+  </mitre>
+  <group>ir_lab_persistence,</group>
+</rule>
+</group>
+<group name="ir_lab,linux_persistence,">
+  <rule id="100105" level="8">
+    <if_sid>550,554</if_sid>
+    <field name="file" type="pcre2">^/etc/cron\.d/</field>
+    <description>IR Lab: Linux Cron persistence location changed</description>
+    <mitre>
+      <id>T1053.003</id>
+    </mitre>
+    <group>ir_lab_cron,</group>
+  </rule>
+</group>
+<group name="ir_lab,linux_persistence,">
+  <rule id="100106" level="8">
+    <if_sid>550,554</if_sid>
+    <field name="file" type="pcre2">^/etc/systemd/system/</field>
+    <description>IR Lab: Linux systemd service persistence location changed</description>
+    <mitre>
+      <id>T1543.002</id>
+    </mitre>
+    <group>ir_lab_systemd,</group>
+  </rule>
+</group>
