@@ -1,6 +1,6 @@
 # Evidence Index and Screenshot Collection Plan
 
-**Status:** IR-LAB-003 original alert and IR-LAB-004 Cron/systemd screenshots are uploaded as redacted derivatives. IR-LAB-005 Registry screenshots and IR-LAB-003 post-tuning image remain pending. This directory intentionally contains no raw forensic logs or unredacted event exports.
+**Status:** IR-LAB-003 original alert and IR-LAB-004 Cron/systemd screenshots are uploaded as redacted derivatives. IR-LAB-005 screenshots are uploaded; only the IR-LAB-003 post-tuning image remains pending. This directory intentionally contains no raw forensic logs or unredacted event exports.
 
 ## Published case studies
 
@@ -18,7 +18,7 @@
 | [Cron alert](screenshots/IR-LAB-004/IR-LAB-004-cron-alert-redacted.png) and [Cron FIM details](screenshots/IR-LAB-004/IR-LAB-004-cron-fim-redacted.png) | IR-LAB-004 | Rule 100105, real-time FIM `added` event and `/etc/cron.d/ir-lab-004` | Uploaded; redacted derivatives |
 | [systemd alert](screenshots/IR-LAB-004/IR-LAB-004-systemd-alert-redacted.png) and [systemd FIM details](screenshots/IR-LAB-004/IR-LAB-004-systemd-fim-redacted.png) | IR-LAB-004 | Rule 100106, real-time FIM `added` event and `/etc/systemd/system/ir-lab-004.service` | Uploaded; redacted derivatives |
 | [Encoded command](screenshots/IR-LAB-005/IR-LAB-005-powershell-process-redacted.png), [process ancestry](screenshots/IR-LAB-005/IR-LAB-005-powershell-ancestry-redacted.png), [Sysmon Event 1](screenshots/IR-LAB-005/IR-LAB-005-powershell-sysmon-redacted.png), [rule 92057](screenshots/IR-LAB-005/IR-LAB-005-powershell-rule-redacted.png) | IR-LAB-005 | PowerShell encoded-command process creation, parent-child linkage, built-in rule 92057, T1059.001 | Uploaded; redacted derivatives |
-| `ir-lab-005-registry.png` | IR-LAB-005 | Rule 100104, Sysmon Registry SetValue, benign Run-key test value | Not captured for repository |
+| [Registry event](screenshots/IR-LAB-005/IR-LAB-005-registry-event-redacted.png), [Sysmon event details](screenshots/IR-LAB-005/IR-LAB-005-registry-sysmon-redacted.png), [Wazuh rule 100104](screenshots/IR-LAB-005/IR-LAB-005-registry-rule-redacted.png) | IR-LAB-005 | Rule 100104, Sysmon Event 13 Registry SetValue, benign `IR-LAB-005` Run-key value and T1547.001 | Uploaded; redacted derivatives |
 
 **Screenshots must be from the actual lab.** Do not mock dashboard views or recreate an event image and present it as an original alert.
 
